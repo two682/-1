@@ -1,0 +1,103 @@
+配置: configs/hik.yaml
+阶段: step
+输入: 相机
+检测器: 传统 CV
+帧数: 不限（按 Enter 结束）
+
+
+########## 第 1/6 级：det ##########
+[2026-11-20 20:13:55.337] [spv] [info] HikRobot's daemon thread started.
+[2026-11-20 20:13:55.790] [spv] [info] HikRobot's capture thread started.
+[2026-11-20 20:13:55.817] [spv] [info] 相机参数: 1440x1080 像素格式=0x1080009 帧长=1555200 原始灰度范围=[0, 27]
+Gtk-Message: 20:13:55.894: Failed to load module "canberra-gtk-module"
+[2026-11-20 20:13:56.221] [spv] [warning] MV_CC_GetImageBuffer failed: 0x80000007
+[2026-11-20 20:13:56.221] [spv] [info] HikRobot's capture thread stopped.
+[2026-11-20 20:13:56.390] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:13:56.403] [spv] [warning] MV_CC_OpenDevice 访问被拒（0x80000203）：设备被占用，先完全退出 MVS 客户端
+[2026-11-20 20:13:57.644] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:14:05.470] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:14:05.770] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:14:06.972] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:14:10.580] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:14:10.881] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:14:12.985] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:14:15.691] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:14:15.991] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:14:18.998] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:14:20.802] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:14:21.102] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:14:25.011] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:14:25.913] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:14:26.213] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:14:31.024] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:14:31.025] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:14:31.325] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:14:36.136] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:14:36.436] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:14:37.037] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:14:41.246] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:14:41.546] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:14:43.049] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:14:46.357] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:14:46.657] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:14:49.062] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:14:51.469] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:14:51.769] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:14:55.076] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:14:56.580] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:14:56.880] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:15:01.089] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:15:01.691] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:15:01.991] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:15:06.803] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:15:07.104] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:15:07.104] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:15:11.915] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:15:12.215] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:15:13.118] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:15:17.025] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:15:17.325] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:15:19.129] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:15:22.135] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:15:22.435] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:15:25.140] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:15:27.244] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:15:27.544] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:15:31.151] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:15:32.354] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:15:32.654] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:15:37.163] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:15:37.464] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:15:37.765] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:15:42.575] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:15:42.876] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:15:43.176] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:15:47.685] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:15:47.985] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:15:49.188] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:15:52.802] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:15:53.103] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:15:55.208] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:15:57.915] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:15:58.215] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:16:01.225] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:16:03.028] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:16:03.329] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:16:07.237] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:16:08.139] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:16:08.439] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:16:13.250] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:16:13.250] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:16:13.551] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:16:18.362] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:16:18.662] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:16:19.264] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:16:23.473] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:16:23.773] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:16:25.277] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:16:28.584] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:16:28.884] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:16:31.289] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:16:33.694] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:16:33.995] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:16:37.301] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000

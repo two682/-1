@@ -1,0 +1,47 @@
+配置: configs/hik.yaml
+阶段: step
+输入: 相机
+检测器: 传统 CV
+帧数: 不限（按 Enter 结束）
+
+
+########## 第 1/6 级：det ##########
+[2026-11-20 19:55:28.372] [spv] [info] HikRobot's daemon thread started.
+[2026-11-20 19:55:28.826] [spv] [info] HikRobot's capture thread started.
+[2026-11-20 19:55:28.850] [spv] [info] 相机参数: 1440x1080 像素格式=0x1080009 帧长=1555200 原始灰度范围=[0, 204]
+Gtk-Message: 19:55:28.888: Failed to load module "canberra-gtk-module"
+
+==== det 阶段汇总 ====
+帧数        : 276
+检出帧      : 0 (0.0%)
+平均装甲板  : 0.00
+检测耗时    : 9.80 ms/帧
+
+########## 第 2/6 级：cls ##########
+
+==== cls 阶段汇总 ====
+帧数        : 213
+检出帧      : 0 (0.0%)
+平均装甲板  : 0.00
+检测耗时    : 9.33 ms/帧
+分类耗时    : 0.00 ms/帧
+
+########## 第 3/6 级：solve ##########
+  帧8550 dist=1.53 m  w_px=213.5  期望dist=1.52  fx_impl=2417  small/135mm sentry  yaw=4.7°
+  帧8565 dist=1.48 m  w_px=213.1  期望dist=1.52  fx_impl=2333  small/135mm sentry  yaw=-26.8°
+  帧8580 dist=1.47 m  w_px=213.2  期望dist=1.52  fx_impl=2318  small/135mm sentry  yaw=-28.0°
+  帧8595 dist=1.48 m  w_px=213.7  期望dist=1.52  fx_impl=2338  small/135mm sentry  yaw=-26.6°
+  帧8610 dist=1.49 m  w_px=212.8  期望dist=1.53  fx_impl=2348  small/135mm sentry  yaw=-25.3°
+  帧8625 dist=1.48 m  w_px=212.6  期望dist=1.53  fx_impl=2323  small/135mm sentry  yaw=-27.4°
+  帧8640 dist=1.47 m  w_px=212.4  期望dist=1.53  fx_impl=2321  small/135mm sentry  yaw=-27.3°
+  帧8655 dist=1.47 m  w_px=213.3  期望dist=1.52  fx_impl=2326  small/135mm sentry  yaw=-27.4°
+  帧8670 dist=1.53 m  w_px=212.5  期望dist=1.53  fx_impl=2413  small/135mm sentry  yaw=1.4°
+  帧8685 dist=1.49 m  w_px=212.8  期望dist=1.53  fx_impl=2350  small/135mm sentry  yaw=-25.2°
+  帧8700 dist=1.47 m  w_px=213.6  期望dist=1.52  fx_impl=2327  small/135mm sentry  yaw=-26.9°
+  帧8715 dist=1.47 m  w_px=213.0  期望dist=1.52  fx_impl=2324  small/135mm sentry  yaw=-27.7°
+  帧8730 dist=1.48 m  w_px=213.1  期望dist=1.52  fx_impl=2330  small/135mm sentry  yaw=-27.4°
+
+########## 第 4/6 级：track ##########
+
+########## 第 5/6 级：aim ##########
+[2026-11-20 20:01:26.511] [spv] [info] [Aimer] successfully loading shootmode

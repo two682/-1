@@ -1,0 +1,5 @@
+[2026-11-20 20:22:23.184] [spv] [info] HikRobot's daemon thread started.
+[2026-11-20 20:22:23.226] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:22:23.526] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:22:24.731] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:22:24.731] [spv] [warning] Unable to open usb!（权限不足 或 SDK 缺少 transport 库）

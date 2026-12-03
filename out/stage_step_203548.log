@@ -1,0 +1,137 @@
+配置: configs/hik.yaml
+阶段: step
+输入: 相机
+检测器: 传统 CV
+帧数: 不限（按 Enter 结束）
+
+
+########## 第 1/6 级：det ##########
+[2026-11-20 20:35:48.905] [spv] [info] HikRobot's daemon thread started.
+[2026-11-20 20:35:49.488] [spv] [info] HikRobot's capture thread started.
+[2026-11-20 20:35:49.514] [spv] [info] 相机参数: 1440x1080 像素格式=0x1080009 帧长=1555200 原始灰度范围=[0, 107]
+Gtk-Message: 20:35:49.581: Failed to load module "canberra-gtk-module"
+
+==== det 阶段汇总 ====
+帧数        : 3540
+检出帧      : 234 (6.6%)
+平均装甲板  : 0.07
+检测耗时    : 8.68 ms/帧
+
+########## 第 2/6 级：cls ##########
+[2026-11-20 20:37:15.279] [spv] [debug] see strange armor: small base
+
+==== cls 阶段汇总 ====
+帧数        : 799
+检出帧      : 523 (65.5%)
+平均装甲板  : 0.65
+检测耗时    : 13.89 ms/帧
+分类耗时    : 1.54 ms/帧
+
+########## 第 3/6 级：solve ##########
+  帧 105 dist=0.63 m  w_px=519.6  期望dist=0.62  fx_impl=2424  small/135mm sentry  yaw=19.4°
+  帧 120 dist=0.62 m  w_px=531.4  期望dist=0.61  fx_impl=2433  small/135mm sentry  yaw=8.5°
+  帧 135 dist=0.61 m  w_px=543.2  期望dist=0.60  fx_impl=2443  small/135mm sentry  yaw=10.4°
+  帧 150 dist=0.61 m  w_px=546.0  期望dist=0.59  fx_impl=2448  small/135mm sentry  yaw=9.3°
+  帧 165 dist=0.61 m  w_px=545.2  期望dist=0.60  fx_impl=2448  small/135mm sentry  yaw=10.3°
+  帧 180 dist=0.61 m  w_px=544.9  期望dist=0.60  fx_impl=2443  small/135mm sentry  yaw=12.1°
+  帧 195 dist=0.60 m  w_px=548.3  期望dist=0.59  fx_impl=2452  small/135mm sentry  yaw=10.1°
+  帧 210 dist=0.60 m  w_px=547.7  期望dist=0.59  fx_impl=2451  small/135mm sentry  yaw=12.0°
+  帧 225 dist=0.60 m  w_px=546.4  期望dist=0.59  fx_impl=2444  small/135mm sentry  yaw=11.2°
+  帧 240 dist=0.61 m  w_px=540.3  期望dist=0.60  fx_impl=2430  small/135mm sentry  yaw=9.5°
+  帧 255 dist=0.61 m  w_px=536.1  期望dist=0.61  fx_impl=2412  small/135mm sentry  yaw=6.7°
+  帧 270 dist=0.61 m  w_px=528.4  期望dist=0.61  fx_impl=2402  small/135mm sentry  yaw=6.8°
+  帧 285 dist=0.60 m  w_px=537.6  期望dist=0.60  fx_impl=2401  small/135mm sentry  yaw=10.4°
+  帧 300 dist=0.60 m  w_px=537.9  期望dist=0.60  fx_impl=2396  small/135mm sentry  yaw=10.3°
+  帧 315 dist=0.60 m  w_px=535.4  期望dist=0.61  fx_impl=2394  small/135mm sentry  yaw=7.3°
+  帧 330 dist=0.60 m  w_px=536.8  期望dist=0.60  fx_impl=2387  small/135mm sentry  yaw=8.2°
+  帧 345 dist=0.60 m  w_px=537.0  期望dist=0.60  fx_impl=2381  small/135mm sentry  yaw=9.2°
+  帧 360 dist=0.60 m  w_px=540.3  期望dist=0.60  fx_impl=2394  small/135mm sentry  yaw=9.8°
+  帧 375 dist=0.59 m  w_px=542.4  期望dist=0.60  fx_impl=2390  small/135mm sentry  yaw=3.8°
+  帧 390 dist=0.60 m  w_px=534.2  期望dist=0.61  fx_impl=2394  small/135mm sentry  yaw=9.4°
+  帧 405 dist=0.60 m  w_px=540.4  期望dist=0.60  fx_impl=2394  small/135mm sentry  yaw=7.5°
+  帧 420 dist=0.60 m  w_px=538.6  期望dist=0.60  fx_impl=2384  small/135mm sentry  yaw=8.3°
+  帧 435 dist=0.60 m  w_px=539.5  期望dist=0.60  fx_impl=2394  small/135mm sentry  yaw=9.3°
+  帧 450 dist=0.60 m  w_px=542.2  期望dist=0.60  fx_impl=2401  small/135mm sentry  yaw=8.1°
+  帧 465 dist=0.60 m  w_px=543.0  期望dist=0.60  fx_impl=2394  small/135mm sentry  yaw=9.9°
+  帧 480 dist=0.59 m  w_px=544.0  期望dist=0.60  fx_impl=2394  small/135mm sentry  yaw=9.9°
+  帧 495 dist=0.59 m  w_px=544.9  期望dist=0.60  fx_impl=2399  small/135mm sentry  yaw=9.7°
+  帧 510 dist=0.59 m  w_px=543.7  期望dist=0.60  fx_impl=2392  small/135mm sentry  yaw=9.9°
+  帧 525 dist=0.59 m  w_px=544.4  期望dist=0.60  fx_impl=2396  small/135mm sentry  yaw=9.0°
+  帧 540 dist=0.59 m  w_px=549.4  期望dist=0.59  fx_impl=2403  small/135mm sentry  yaw=8.9°
+  帧 555 dist=0.59 m  w_px=549.8  期望dist=0.59  fx_impl=2407  small/135mm sentry  yaw=8.8°
+  帧 570 dist=0.59 m  w_px=546.7  期望dist=0.59  fx_impl=2403  small/135mm sentry  yaw=6.3°
+  帧 585 dist=0.59 m  w_px=545.2  期望dist=0.60  fx_impl=2399  small/135mm sentry  yaw=6.3°
+  帧 600 dist=0.59 m  w_px=545.1  期望dist=0.60  fx_impl=2396  small/135mm sentry  yaw=4.5°
+  帧 615 dist=0.59 m  w_px=548.1  期望dist=0.59  fx_impl=2403  small/135mm sentry  yaw=5.2°
+  帧 630 dist=0.59 m  w_px=550.5  期望dist=0.59  fx_impl=2407  small/135mm sentry  yaw=5.0°
+  帧 645 dist=0.59 m  w_px=548.0  期望dist=0.59  fx_impl=2406  small/135mm sentry  yaw=4.6°
+  帧 660 dist=0.59 m  w_px=544.8  期望dist=0.60  fx_impl=2399  small/135mm sentry  yaw=4.5°
+  帧 675 dist=0.60 m  w_px=539.7  期望dist=0.60  fx_impl=2393  small/135mm sentry  yaw=6.5°
+  帧 690 dist=0.60 m  w_px=539.1  期望dist=0.60  fx_impl=2392  small/135mm sentry  yaw=6.5°
+  帧 705 dist=0.60 m  w_px=541.4  期望dist=0.60  fx_impl=2403  small/135mm sentry  yaw=5.4°
+  帧 720 dist=0.60 m  w_px=543.2  期望dist=0.60  fx_impl=2404  small/135mm sentry  yaw=6.3°
+  帧 735 dist=0.60 m  w_px=544.4  期望dist=0.60  fx_impl=2405  small/135mm sentry  yaw=6.2°
+  帧 750 dist=0.60 m  w_px=544.1  期望dist=0.60  fx_impl=2398  small/135mm sentry  yaw=6.4°
+  帧 765 dist=0.60 m  w_px=543.7  期望dist=0.60  fx_impl=2399  small/135mm sentry  yaw=5.5°
+  帧 780 dist=0.60 m  w_px=541.2  期望dist=0.60  fx_impl=2399  small/135mm sentry  yaw=7.4°
+
+==== solve 阶段汇总 ====
+帧数        : 837
+检出帧      : 678 (81.0%)
+平均装甲板  : 0.81
+检测耗时    : 13.53 ms/帧
+解算耗时    : 0.73 ms/帧
+
+########## 第 4/6 级：track ##########
+[2026-11-20 20:37:55.494] [spv] [debug] see strange armor: big sentry
+[2026-11-20 20:37:57.365] [spv] [debug] see strange armor: small base
+
+==== track 阶段汇总 ====
+帧数        : 2110
+检出帧      : 727 (34.5%)
+平均装甲板  : 0.34
+检测耗时    : 7.74 ms/帧
+解算耗时    : 0.30 ms/帧
+跟踪耗时    : 0.32 ms/帧，有目标帧 827 (39.2%)
+状态分布    :  detecting 18(0.9%)  lost 1283(60.8%)  temp_lost 100(4.7%)  tracking 709(33.6%)
+捕获/丢失   : 进入 tracking 25 次，掉出 25 次，首次 tracking 在第 146 帧
+
+########## 第 5/6 级：aim ##########
+[2026-11-20 20:38:28.604] [spv] [info] [Aimer] successfully loading shootmode
+
+==== aim 阶段汇总 ====
+帧数        : 444
+检出帧      : 276 (62.2%)
+平均装甲板  : 0.62
+检测耗时    : 9.60 ms/帧
+解算耗时    : 0.53 ms/帧
+跟踪耗时    : 0.57 ms/帧，有目标帧 292 (65.8%)
+状态分布    :  detecting 4(0.9%)  lost 152(34.2%)  temp_lost 16(3.6%)  tracking 272(61.3%)
+捕获/丢失   : 进入 tracking 2 次，掉出 2 次，首次 tracking 在第 118 帧
+瞄准耗时    : 0.08 ms/帧
+有效指令    : 292 帧 (65.8%)
+yaw 指令    : 平均 +0.104 rad  范围 [+0.089, +0.124] rad (5.1° ~ 7.1°)
+pitch 指令  : 平均 +0.052 rad  范围 [+0.022, +0.090] rad (1.3° ~ 5.2°)
+
+########## 第 6/6 级：fire ##########
+[2026-11-20 20:38:38.630] [spv] [info] [Aimer] successfully loading shootmode
+
+==== fire 阶段汇总 ====
+帧数        : 236
+检出帧      : 80 (33.9%)
+平均装甲板  : 0.34
+检测耗时    : 7.94 ms/帧
+解算耗时    : 0.28 ms/帧
+跟踪耗时    : 0.30 ms/帧，有目标帧 95 (40.3%)
+状态分布    :  detecting 14(5.9%)  lost 141(59.7%)  temp_lost 15(6.4%)  tracking 66(28.0%)
+捕获/丢失   : 进入 tracking 1 次，掉出 1 次，首次 tracking 在第 120 帧
+瞄准耗时    : 0.05 ms/帧
+有效指令    : 95 帧 (40.3%)
+yaw 指令    : 平均 +0.127 rad  范围 [+0.124, +0.132] rad (7.1° ~ 7.5°)
+pitch 指令  : 平均 +0.082 rad  范围 [+0.079, +0.085] rad (4.5° ~ 4.9°)
+开火次数    : 0
+
+全部 6 级跑完。
+[2026-11-20 20:38:43.873] [spv] [info] HikRobot's capture thread stopped.
+[2026-11-20 20:38:43.891] [spv] [info] HikRobot's daemon thread stopped.
+[2026-11-20 20:38:43.896] [spv] [info] HikRobot destructed.

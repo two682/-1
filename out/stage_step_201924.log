@@ -1,0 +1,37 @@
+配置: configs/hik.yaml
+阶段: step
+输入: 相机
+检测器: 传统 CV
+帧数: 不限（按 Enter 结束）
+
+
+########## 第 1/6 级：det ##########
+[2026-11-20 20:19:24.712] [spv] [info] HikRobot's daemon thread started.
+[2026-11-20 20:19:25.253] [spv] [info] HikRobot's capture thread started.
+[2026-11-20 20:19:25.280] [spv] [info] 相机参数: 1440x1080 像素格式=0x1080009 帧长=1555200 原始灰度范围=[0, 149]
+Gtk-Message: 20:19:25.366: Failed to load module "canberra-gtk-module"
+[2026-11-20 20:19:26.815] [spv] [warning] MV_CC_GetImageBuffer failed: 0x80000007
+[2026-11-20 20:19:26.815] [spv] [info] HikRobot's capture thread stopped.
+[2026-11-20 20:19:27.053] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:19:33.176] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:19:33.477] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:19:34.393] [spv] [warning] Unable to open usb!（权限不足 或 SDK 缺少 transport 库）
+[2026-11-20 20:19:35.896] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:19:38.301] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:19:38.601] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:19:40.404] [spv] [warning] Unable to open usb!（权限不足 或 SDK 缺少 transport 库）
+[2026-11-20 20:19:41.908] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:19:43.412] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:19:43.712] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:19:46.417] [spv] [warning] Unable to open usb!（权限不足 或 SDK 缺少 transport 库）
+[2026-11-20 20:19:47.919] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:19:48.521] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:19:48.821] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:19:52.427] [spv] [warning] Unable to open usb!（权限不足 或 SDK 缺少 transport 库）
+[2026-11-20 20:19:53.630] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:19:53.930] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:19:53.930] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:19:58.439] [spv] [warning] Unable to open usb!（权限不足 或 SDK 缺少 transport 库）
+[2026-11-20 20:19:58.740] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:19:59.040] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:19:59.942] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000

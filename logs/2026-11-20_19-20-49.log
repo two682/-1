@@ -1,0 +1,9 @@
+[2026-11-20 19:20:49.223] [spv] [info] HikRobot's daemon thread started.
+[2026-11-20 19:20:49.695] [spv] [info] HikRobot's capture thread started.
+[2026-11-20 19:20:49.796] [spv] [warning] MV_CC_GetImageBuffer failed: 0x80000007
+[2026-11-20 19:20:49.796] [spv] [info] HikRobot's capture thread stopped.
+[2026-11-20 19:20:49.995] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 19:20:50.015] [spv] [warning] MV_CC_OpenDevice 访问被拒（0x80000203）：设备被占用，先完全退出 MVS 客户端
+[2026-11-20 19:20:51.274] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 19:20:55.102] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 19:20:55.120] [spv] [warning] MV_CC_OpenDevice 访问被拒（0x80000203）：设备被占用，先完全退出 MVS 客户端

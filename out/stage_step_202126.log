@@ -1,0 +1,31 @@
+配置: configs/hik.yaml
+阶段: step
+输入: 相机
+检测器: 传统 CV
+帧数: 不限（按 Enter 结束）
+
+
+########## 第 1/6 级：det ##########
+[2026-11-20 20:21:26.499] [spv] [info] HikRobot's daemon thread started.
+[2026-11-20 20:21:26.545] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:21:26.845] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:21:28.048] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:21:28.048] [spv] [warning] Unable to open usb!（权限不足 或 SDK 缺少 transport 库）
+[2026-11-20 20:21:31.657] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:21:31.957] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:21:34.061] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:21:34.062] [spv] [warning] Unable to open usb!（权限不足 或 SDK 缺少 transport 库）
+[2026-11-20 20:21:36.768] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:21:37.068] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:21:40.075] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:21:40.075] [spv] [warning] Unable to open usb!（权限不足 或 SDK 缺少 transport 库）
+[2026-11-20 20:21:41.879] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:21:42.179] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:21:46.090] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:21:46.090] [spv] [warning] Unable to open usb!（权限不足 或 SDK 缺少 transport 库）
+[2026-11-20 20:21:46.993] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:21:47.293] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 20:21:52.104] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 20:21:52.104] [spv] [warning] Unable to open usb!（权限不足 或 SDK 缺少 transport 库）
+[2026-11-20 20:21:52.104] [spv] [warning] 枚举不到相机（设备不在总线上）：lsusb -d 2bdf:0001 看看，掉线就拔插一次
+[2026-11-20 20:21:52.405] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）

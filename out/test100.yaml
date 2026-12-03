@@ -1,0 +1,101 @@
+R_camera2gimbal:
+- 0.04673692962645524
+- -0.05521194132411421
+- 0.9973802188455086
+- -0.9988159816246124
+- -0.016078770676278314
+- 0.0459141370909011
+- 0.013501639172863072
+- -0.9983451881332241
+- -0.05589804174462187
+R_gimbal2imubody:
+- 1
+- 0
+- 0
+- 0
+- 1
+- 0
+- 0
+- 0
+- 1
+auto_fire: true
+bullet_speed: 25.0
+camera_matrix:
+- 2404.048819
+- 0
+- 715.464987
+- 0
+- 2403.674096
+- 540.743026
+- 0
+- 0
+- 1
+camera_name: hikrobot
+can_interface: can0
+classify_model: assets/tiny_resnet.onnx
+command_latency: 0.02
+comming_angle: 45.0
+decision_speed: 10.0
+device: CPU
+distort_coeffs:
+- -0.032271593414
+- 0.35905530601
+- 0.00011494981319
+- 0.00039870897997
+- -1.8532416696
+enemy_color: red
+exposure_ms: 100.0
+fire_pitch_tol: 0.012
+fire_yaw_tol: 0.008
+first_tolerance: 0.5
+fov_h: 60
+fov_v: 45
+gain: 40.0
+gravity: 9.8
+high_speed_delay_time: 0.0
+image_height: 1080
+image_width: 1440
+judge_distance: 8.0
+lead_gain: 1.0
+leaving_angle: 45.0
+left_yaw_offset: 0.0
+low_speed_delay_time: 0.0
+max_angle_error: 45
+max_armor_ratio: 5
+max_fire_distance: 8.0
+max_lightbar_ratio: 20
+max_rectangular_error: 25
+max_side_ratio: 1.5
+max_temp_lost_count: 15
+min_armor_ratio: 1
+min_confidence: 0.8
+min_detect_count: 5
+min_hit_count: 3
+min_lightbar_length: 8
+min_lightbar_ratio: 1.5
+outpost_max_temp_lost_count: 100
+pitch_offset: 0.0
+right_yaw_offset: 0.0
+roi:
+  height: 600
+  width: 600
+  x: 420
+  y: 50
+second_tolerance: 0.3
+t_camera2gimbal:
+- 0
+- 0
+- 0
+threshold: 150
+usb_exposure: 250
+usb_frame_rate: 120
+usb_gain: 10
+usb_gamma: 160
+use_roi: false
+use_traditional: true
+vid_pid: 2bdf:0001
+yaw_offset: 0.0
+yolo11_model_path: assets/yolo11.xml
+yolo_name: yolov5
+yolov5_model_path: assets/yolov5.xml
+yolov8_model_path: assets/yolov8.xml

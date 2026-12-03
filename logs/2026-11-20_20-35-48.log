@@ -1,0 +1,11 @@
+[2026-11-20 20:35:48.905] [spv] [info] HikRobot's daemon thread started.
+[2026-11-20 20:35:49.488] [spv] [info] HikRobot's capture thread started.
+[2026-11-20 20:35:49.514] [spv] [info] 相机参数: 1440x1080 像素格式=0x1080009 帧长=1555200 原始灰度范围=[0, 107]
+[2026-11-20 20:37:15.279] [spv] [debug] see strange armor: small base
+[2026-11-20 20:37:55.494] [spv] [debug] see strange armor: big sentry
+[2026-11-20 20:37:57.365] [spv] [debug] see strange armor: small base
+[2026-11-20 20:38:28.604] [spv] [info] [Aimer] successfully loading shootmode
+[2026-11-20 20:38:38.630] [spv] [info] [Aimer] successfully loading shootmode
+[2026-11-20 20:38:43.873] [spv] [info] HikRobot's capture thread stopped.
+[2026-11-20 20:38:43.891] [spv] [info] HikRobot's daemon thread stopped.
+[2026-11-20 20:38:43.896] [spv] [info] HikRobot destructed.

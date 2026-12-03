@@ -1,0 +1,171 @@
+配置: configs/hik.yaml
+阶段: step
+输入: 相机
+检测器: 传统 CV
+帧数: 不限（按 Enter 结束）
+
+
+########## 第 1/6 级：det ##########
+[2026-11-20 19:46:31.010] [spv] [info] HikRobot's daemon thread started.
+[2026-11-20 19:46:31.576] [spv] [info] HikRobot's capture thread started.
+[2026-11-20 19:46:31.603] [spv] [info] 相机参数: 1440x1080 像素格式=0x1080009 帧长=1555200 原始灰度范围=[0, 255]
+Gtk-Message: 19:46:31.730: Failed to load module "canberra-gtk-module"
+[2026-11-20 19:49:13.329] [spv] [debug] See pattern 5
+[2026-11-20 19:49:13.397] [spv] [debug] See pattern 5
+[2026-11-20 19:49:36.790] [spv] [debug] See pattern 5
+
+==== det 阶段汇总 ====
+帧数        : 9868
+检出帧      : 1795 (18.2%)
+平均装甲板  : 0.18
+检测耗时    : 20.49 ms/帧
+
+########## 第 2/6 级：cls ##########
+
+==== cls 阶段汇总 ====
+帧数        : 14
+检出帧      : 0 (0.0%)
+平均装甲板  : 0.00
+检测耗时    : 7.90 ms/帧
+分类耗时    : 0.00 ms/帧
+
+########## 第 3/6 级：solve ##########
+  帧 330 dist=0.60 m  w_px=507.6  期望dist=0.64  fx_impl=2266  small/135mm sentry  yaw=23.5°
+  帧 345 dist=0.61 m  w_px=530.7  期望dist=0.61  fx_impl=2390  small/135mm sentry  yaw=3.6°
+  帧 360 dist=0.63 m  w_px=517.0  期望dist=0.63  fx_impl=2408  small/135mm sentry  yaw=3.8°
+  帧 375 dist=0.63 m  w_px=512.9  期望dist=0.63  fx_impl=2388  small/135mm sentry  yaw=8.7°
+  帧 390 dist=0.63 m  w_px=513.5  期望dist=0.63  fx_impl=2404  small/135mm sentry  yaw=7.8°
+  帧 405 dist=0.63 m  w_px=514.5  期望dist=0.63  fx_impl=2405  small/135mm sentry  yaw=3.8°
+  帧 420 dist=0.63 m  w_px=512.8  期望dist=0.63  fx_impl=2397  small/135mm sentry  yaw=1.5°
+  帧 435 dist=0.62 m  w_px=512.8  期望dist=0.63  fx_impl=2372  small/135mm sentry  yaw=-5.7°
+  帧 450 dist=0.63 m  w_px=513.4  期望dist=0.63  fx_impl=2381  small/135mm sentry  yaw=-4.8°
+  帧 465 dist=0.62 m  w_px=512.3  期望dist=0.63  fx_impl=2357  small/135mm sentry  yaw=-6.8°
+  帧 480 dist=0.62 m  w_px=515.4  期望dist=0.63  fx_impl=2372  small/135mm sentry  yaw=-7.2°
+  帧 495 dist=0.63 m  w_px=515.0  期望dist=0.63  fx_impl=2391  small/135mm sentry  yaw=-2.5°
+  帧 510 dist=0.63 m  w_px=516.3  期望dist=0.63  fx_impl=2397  small/135mm sentry  yaw=-2.2°
+  帧 525 dist=0.63 m  w_px=516.1  期望dist=0.63  fx_impl=2406  small/135mm sentry  yaw=1.8°
+  帧 540 dist=0.63 m  w_px=516.1  期望dist=0.63  fx_impl=2401  small/135mm sentry  yaw=3.7°
+  帧4500 dist=0.59 m  w_px=517.1  期望dist=0.63  fx_impl=2259  small/135mm sentry  yaw=-17.9°
+  帧4515 dist=0.58 m  w_px=514.7  期望dist=0.63  fx_impl=2201  small/135mm sentry  yaw=-22.2°
+  帧4530 dist=0.63 m  w_px=511.4  期望dist=0.63  fx_impl=2399  small/135mm sentry  yaw=0.3°
+  帧4545 dist=0.64 m  w_px=508.0  期望dist=0.64  fx_impl=2409  small/135mm sentry  yaw=1.1°
+  帧4560 dist=0.63 m  w_px=512.1  期望dist=0.63  fx_impl=2404  small/135mm sentry  yaw=0.2°
+  帧4575 dist=0.63 m  w_px=511.5  期望dist=0.63  fx_impl=2396  small/135mm sentry  yaw=0.5°
+  帧4590 dist=0.62 m  w_px=519.2  期望dist=0.63  fx_impl=2399  small/135mm sentry  yaw=0.5°
+  帧4605 dist=0.63 m  w_px=515.4  期望dist=0.63  fx_impl=2401  small/135mm sentry  yaw=0.3°
+  帧4620 dist=0.63 m  w_px=513.4  期望dist=0.63  fx_impl=2394  small/135mm sentry  yaw=1.1°
+  帧4635 dist=0.64 m  w_px=505.7  期望dist=0.64  fx_impl=2394  small/135mm sentry  yaw=4.6°
+  帧4650 dist=0.63 m  w_px=513.8  期望dist=0.63  fx_impl=2393  small/135mm sentry  yaw=7.1°
+  帧4665 dist=0.62 m  w_px=520.5  期望dist=0.62  fx_impl=2402  small/135mm sentry  yaw=6.9°
+  帧4680 dist=0.62 m  w_px=524.4  期望dist=0.62  fx_impl=2400  small/135mm sentry  yaw=5.7°
+  帧4695 dist=0.62 m  w_px=523.7  期望dist=0.62  fx_impl=2401  small/135mm sentry  yaw=5.6°
+  帧4710 dist=0.61 m  w_px=527.2  期望dist=0.62  fx_impl=2397  small/135mm sentry  yaw=4.6°
+  帧4725 dist=0.62 m  w_px=521.6  期望dist=0.62  fx_impl=2398  small/135mm sentry  yaw=7.3°
+  帧4740 dist=0.61 m  w_px=526.8  期望dist=0.62  fx_impl=2393  small/135mm sentry  yaw=4.5°
+  帧4755 dist=0.63 m  w_px=507.0  期望dist=0.64  fx_impl=2368  small/135mm sentry  yaw=-8.7°
+  帧4950 dist=0.67 m  w_px=468.2  期望dist=0.69  fx_impl=2337  small/135mm sentry  yaw=-6.3°
+  帧4980 dist=0.63 m  w_px=509.4  期望dist=0.64  fx_impl=2379  small/135mm sentry  yaw=-4.4°
+  帧4995 dist=0.63 m  w_px=508.6  期望dist=0.64  fx_impl=2379  small/135mm sentry  yaw=-2.7°
+  帧5010 dist=0.63 m  w_px=516.9  期望dist=0.63  fx_impl=2424  small/135mm sentry  yaw=9.8°
+  帧5025 dist=0.63 m  w_px=517.0  期望dist=0.63  fx_impl=2414  small/135mm sentry  yaw=-0.3°
+  帧5040 dist=0.63 m  w_px=513.4  期望dist=0.63  fx_impl=2402  small/135mm sentry  yaw=6.8°
+  帧5055 dist=0.62 m  w_px=516.4  期望dist=0.63  fx_impl=2358  small/135mm sentry  yaw=-13.9°
+  帧5070 dist=0.63 m  w_px=516.0  期望dist=0.63  fx_impl=2399  small/135mm sentry  yaw=5.5°
+  帧5085 dist=0.63 m  w_px=515.4  期望dist=0.63  fx_impl=2397  small/135mm sentry  yaw=3.6°
+  帧5100 dist=0.63 m  w_px=512.3  期望dist=0.63  fx_impl=2396  small/135mm sentry  yaw=0.6°
+  帧5115 dist=0.62 m  w_px=521.6  期望dist=0.62  fx_impl=2381  small/135mm sentry  yaw=-6.6°
+  帧5130 dist=0.63 m  w_px=515.2  期望dist=0.63  fx_impl=2400  small/135mm sentry  yaw=2.6°
+  帧5145 dist=0.63 m  w_px=517.3  期望dist=0.63  fx_impl=2399  small/135mm sentry  yaw=4.7°
+  帧5160 dist=0.62 m  w_px=521.2  期望dist=0.62  fx_impl=2386  small/135mm sentry  yaw=10.5°
+  帧5175 dist=0.62 m  w_px=517.2  期望dist=0.63  fx_impl=2382  small/135mm sentry  yaw=10.6°
+  帧5190 dist=0.62 m  w_px=519.1  期望dist=0.63  fx_impl=2384  small/135mm sentry  yaw=9.6°
+  帧5205 dist=0.62 m  w_px=518.4  期望dist=0.63  fx_impl=2382  small/135mm sentry  yaw=7.7°
+  帧5220 dist=0.62 m  w_px=521.7  期望dist=0.62  fx_impl=2395  small/135mm sentry  yaw=8.4°
+  帧5235 dist=0.62 m  w_px=521.4  期望dist=0.62  fx_impl=2393  small/135mm sentry  yaw=8.5°
+  帧5250 dist=0.62 m  w_px=519.8  期望dist=0.62  fx_impl=2384  small/135mm sentry  yaw=8.6°
+  帧5265 dist=0.62 m  w_px=523.7  期望dist=0.62  fx_impl=2400  small/135mm sentry  yaw=8.4°
+  帧5280 dist=0.62 m  w_px=523.2  期望dist=0.62  fx_impl=2396  small/135mm sentry  yaw=9.4°
+  帧5415 dist=0.64 m  w_px=496.0  期望dist=0.65  fx_impl=2365  small/135mm sentry  yaw=7.1°
+  帧5430 dist=0.64 m  w_px=498.7  期望dist=0.65  fx_impl=2366  small/135mm sentry  yaw=12.3°
+  帧5445 dist=0.63 m  w_px=507.2  期望dist=0.64  fx_impl=2382  small/135mm sentry  yaw=11.5°
+  帧6075 dist=0.61 m  w_px=539.4  期望dist=0.60  fx_impl=2418  small/135mm sentry  yaw=4.7°
+  帧6090 dist=0.61 m  w_px=536.4  期望dist=0.61  fx_impl=2405  small/135mm sentry  yaw=4.0°
+  帧6105 dist=0.60 m  w_px=535.4  期望dist=0.61  fx_impl=2388  small/135mm sentry  yaw=3.9°
+  帧6120 dist=0.60 m  w_px=537.6  期望dist=0.60  fx_impl=2399  small/135mm sentry  yaw=4.7°
+  帧6135 dist=0.60 m  w_px=541.9  期望dist=0.60  fx_impl=2403  small/135mm sentry  yaw=7.2°
+  帧6150 dist=0.60 m  w_px=540.4  期望dist=0.60  fx_impl=2407  small/135mm sentry  yaw=6.3°
+  帧6165 dist=0.60 m  w_px=541.1  期望dist=0.60  fx_impl=2396  small/135mm sentry  yaw=7.3°
+  帧6180 dist=0.60 m  w_px=540.8  期望dist=0.60  fx_impl=2399  small/135mm sentry  yaw=8.3°
+  帧6195 dist=0.60 m  w_px=540.0  期望dist=0.60  fx_impl=2396  small/135mm sentry  yaw=8.3°
+  帧6210 dist=0.60 m  w_px=540.7  期望dist=0.60  fx_impl=2392  small/135mm sentry  yaw=9.1°
+  帧6225 dist=0.60 m  w_px=540.6  期望dist=0.60  fx_impl=2395  small/135mm sentry  yaw=8.2°
+  帧6240 dist=0.60 m  w_px=541.6  期望dist=0.60  fx_impl=2396  small/135mm sentry  yaw=9.0°
+  帧6255 dist=0.60 m  w_px=542.3  期望dist=0.60  fx_impl=2398  small/135mm sentry  yaw=9.0°
+  帧6270 dist=0.60 m  w_px=541.1  期望dist=0.60  fx_impl=2395  small/135mm sentry  yaw=9.2°
+  帧6285 dist=0.60 m  w_px=542.4  期望dist=0.60  fx_impl=2407  small/135mm sentry  yaw=7.3°
+  帧6300 dist=0.60 m  w_px=543.1  期望dist=0.60  fx_impl=2404  small/135mm sentry  yaw=8.8°
+  帧6315 dist=0.60 m  w_px=542.0  期望dist=0.60  fx_impl=2398  small/135mm sentry  yaw=9.0°
+  帧6330 dist=0.60 m  w_px=545.3  期望dist=0.60  fx_impl=2407  small/135mm sentry  yaw=8.8°
+  帧6345 dist=0.60 m  w_px=543.4  期望dist=0.60  fx_impl=2396  small/135mm sentry  yaw=9.1°
+  帧6360 dist=0.59 m  w_px=542.9  期望dist=0.60  fx_impl=2392  small/135mm sentry  yaw=9.9°
+  帧6375 dist=0.59 m  w_px=544.5  期望dist=0.60  fx_impl=2399  small/135mm sentry  yaw=9.1°
+  帧6390 dist=0.59 m  w_px=543.0  期望dist=0.60  fx_impl=2389  small/135mm sentry  yaw=8.9°
+  帧6405 dist=0.60 m  w_px=546.4  期望dist=0.59  fx_impl=2409  small/135mm sentry  yaw=8.7°
+  帧6420 dist=0.59 m  w_px=546.3  期望dist=0.59  fx_impl=2399  small/135mm sentry  yaw=8.8°
+  帧6435 dist=0.59 m  w_px=545.1  期望dist=0.60  fx_impl=2393  small/135mm sentry  yaw=10.6°
+  帧6450 dist=0.59 m  w_px=546.7  期望dist=0.59  fx_impl=2404  small/135mm sentry  yaw=8.0°
+  帧6465 dist=0.59 m  w_px=546.2  期望dist=0.59  fx_impl=2402  small/135mm sentry  yaw=8.1°
+  帧6480 dist=0.59 m  w_px=545.0  期望dist=0.60  fx_impl=2399  small/135mm sentry  yaw=8.1°
+  帧6495 dist=0.59 m  w_px=547.3  期望dist=0.59  fx_impl=2401  small/135mm sentry  yaw=10.5°
+  帧6510 dist=0.59 m  w_px=545.1  期望dist=0.60  fx_impl=2397  small/135mm sentry  yaw=9.8°
+  帧6525 dist=0.59 m  w_px=547.3  期望dist=0.59  fx_impl=2407  small/135mm sentry  yaw=9.4°
+  帧6540 dist=0.59 m  w_px=545.5  期望dist=0.59  fx_impl=2399  small/135mm sentry  yaw=9.0°
+  帧6555 dist=0.59 m  w_px=548.3  期望dist=0.59  fx_impl=2407  small/135mm sentry  yaw=9.9°
+  帧6570 dist=0.59 m  w_px=545.4  期望dist=0.60  fx_impl=2401  small/135mm sentry  yaw=8.1°
+  帧6585 dist=0.59 m  w_px=544.4  期望dist=0.60  fx_impl=2398  small/135mm sentry  yaw=9.8°
+  帧6600 dist=0.60 m  w_px=543.2  期望dist=0.60  fx_impl=2395  small/135mm sentry  yaw=10.8°
+  帧6615 dist=0.60 m  w_px=537.4  期望dist=0.60  fx_impl=2388  small/135mm sentry  yaw=8.4°
+  帧6630 dist=0.60 m  w_px=538.6  期望dist=0.60  fx_impl=2393  small/135mm sentry  yaw=9.3°
+  帧6645 dist=0.60 m  w_px=539.0  期望dist=0.60  fx_impl=2391  small/135mm sentry  yaw=8.3°
+  帧6660 dist=0.60 m  w_px=539.6  期望dist=0.60  fx_impl=2396  small/135mm sentry  yaw=9.2°
+  帧6675 dist=0.60 m  w_px=540.2  期望dist=0.60  fx_impl=2396  small/135mm sentry  yaw=9.1°
+  帧6690 dist=0.60 m  w_px=542.1  期望dist=0.60  fx_impl=2410  small/135mm sentry  yaw=8.1°
+  帧6705 dist=0.60 m  w_px=541.0  期望dist=0.60  fx_impl=2402  small/135mm sentry  yaw=8.3°
+  帧6720 dist=0.60 m  w_px=540.7  期望dist=0.60  fx_impl=2399  small/135mm sentry  yaw=9.3°
+  帧6735 dist=0.60 m  w_px=539.0  期望dist=0.60  fx_impl=2394  small/135mm sentry  yaw=8.3°
+  帧6750 dist=0.60 m  w_px=539.2  期望dist=0.60  fx_impl=2393  small/135mm sentry  yaw=8.3°
+  帧6765 dist=0.60 m  w_px=539.9  期望dist=0.60  fx_impl=2399  small/135mm sentry  yaw=7.4°
+  帧6780 dist=0.60 m  w_px=539.2  期望dist=0.60  fx_impl=2391  small/135mm sentry  yaw=9.2°
+  帧6795 dist=0.60 m  w_px=541.2  期望dist=0.60  fx_impl=2399  small/135mm sentry  yaw=10.0°
+  帧6810 dist=0.60 m  w_px=539.9  期望dist=0.60  fx_impl=2398  small/135mm sentry  yaw=9.1°
+  帧6825 dist=0.60 m  w_px=540.7  期望dist=0.60  fx_impl=2408  small/135mm sentry  yaw=8.2°
+  帧6840 dist=0.60 m  w_px=539.4  期望dist=0.60  fx_impl=2401  small/135mm sentry  yaw=8.3°
+  帧6855 dist=0.60 m  w_px=538.7  期望dist=0.60  fx_impl=2394  small/135mm sentry  yaw=9.1°
+  帧6870 dist=0.60 m  w_px=540.6  期望dist=0.60  fx_impl=2400  small/135mm sentry  yaw=9.2°
+  帧6885 dist=0.60 m  w_px=540.9  期望dist=0.60  fx_impl=2401  small/135mm sentry  yaw=10.0°
+  帧6900 dist=0.60 m  w_px=541.1  期望dist=0.60  fx_impl=2404  small/135mm sentry  yaw=10.0°
+  帧6915 dist=0.60 m  w_px=541.9  期望dist=0.60  fx_impl=2410  small/135mm sentry  yaw=8.2°
+  帧6930 dist=0.60 m  w_px=540.8  期望dist=0.60  fx_impl=2401  small/135mm sentry  yaw=7.5°
+  帧6945 dist=0.60 m  w_px=539.9  期望dist=0.60  fx_impl=2396  small/135mm sentry  yaw=8.3°
+  帧6960 dist=0.60 m  w_px=540.0  期望dist=0.60  fx_impl=2398  small/135mm sentry  yaw=7.5°
+  帧6975 dist=0.60 m  w_px=541.5  期望dist=0.60  fx_impl=2410  small/135mm sentry  yaw=8.3°
+  帧6990 dist=0.60 m  w_px=540.2  期望dist=0.60  fx_impl=2401  small/135mm sentry  yaw=7.5°
+  帧7005 dist=0.60 m  w_px=543.0  期望dist=0.60  fx_impl=2412  small/135mm sentry  yaw=8.1°
+  帧7020 dist=0.60 m  w_px=541.9  期望dist=0.60  fx_impl=2403  small/135mm sentry  yaw=9.1°
+  帧7035 dist=0.60 m  w_px=541.3  期望dist=0.60  fx_impl=2400  small/135mm sentry  yaw=8.2°
+  帧7050 dist=0.60 m  w_px=540.3  期望dist=0.60  fx_impl=2400  small/135mm sentry  yaw=8.3°
+  帧7065 dist=0.60 m  w_px=541.3  期望dist=0.60  fx_impl=2406  small/135mm sentry  yaw=9.9°
+  帧7080 dist=0.61 m  w_px=526.6  期望dist=0.62  fx_impl=2387  small/135mm sentry  yaw=11.7°
+[2026-11-20 19:55:03.315] [spv] [warning] MV_CC_GetImageBuffer failed: 0x80000007
+[2026-11-20 19:55:03.315] [spv] [info] HikRobot's capture thread stopped.
+[2026-11-20 19:55:03.349] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 19:55:03.363] [spv] [warning] MV_CC_OpenDevice 访问被拒（0x80000203）：设备被占用，先完全退出 MVS 客户端
+[2026-11-20 19:55:04.606] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 19:55:08.368] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 19:55:08.382] [spv] [warning] MV_CC_OpenDevice 访问被拒（0x80000203）：设备被占用，先完全退出 MVS 客户端
+[2026-11-20 19:55:10.882] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 19:55:13.391] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 19:55:13.406] [spv] [warning] MV_CC_OpenDevice 访问被拒（0x80000203）：设备被占用，先完全退出 MVS 客户端
+[2026-11-20 19:55:17.158] [spv] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-11-20 19:55:18.415] [spv] [warning] 相机不可用，正在重试……（检查 USB3 口 / 权限 / MVS SDK）
+[2026-11-20 19:55:18.428] [spv] [warning] MV_CC_OpenDevice 访问被拒（0x80000203）：设备被占用，先完全退出 MVS 客户端

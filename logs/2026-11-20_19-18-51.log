@@ -1,0 +1,7 @@
+[2026-11-20 19:18:51.394] [spv] [info] HikRobot's daemon thread started.
+[2026-11-20 19:18:51.852] [spv] [warning] MV_CC_SetFloatValue("Gain", 20) failed: 0x80000102
+[2026-11-20 19:18:51.877] [spv] [info] HikRobot's capture thread started.
+[2026-11-20 19:18:51.892] [spv] [info] 相机参数: 1440x1080 像素格式=0x1080009 帧长=1555200 原始灰度范围=[0, 99]
+[2026-11-20 19:18:53.678] [spv] [info] HikRobot's capture thread stopped.
+[2026-11-20 19:18:53.706] [spv] [info] HikRobot's daemon thread stopped.
+[2026-11-20 19:18:53.708] [spv] [info] HikRobot destructed.
